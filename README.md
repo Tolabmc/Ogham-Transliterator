@@ -1,4 +1,4 @@
-*Ogham Transliterator*
+#Ogham Transliterator
   
 **Team members:**
 - Fred Sheppard 
